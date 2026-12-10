@@ -6,13 +6,14 @@ Welcome to the Riot Games Developer Relations repo. The purpose of this repo is 
 Everything else can be found at the following links:
 
 - Riot Games Developer Portal: [https://developer.riotgames.com/](https://developer.riotgames.com/)
-- Riot Games DevRel Homepage: [https://www.riotgames.com/en/DevRel](https://www.riotgames.com/en/DevRel)
 - Twitter: [https://twitter.com/riotgamesdevrel](https://twitter.com/riotgamesdevrel)
 - Discord: [https://discord.gg/riotgamesdevrel](https://discord.gg/riotgamesdevrel)
 
 # Issue Reporting Guidelines
 
 The Riot Games Developer Relations team wants to address all issues in a timely manner and will inform the responsible teams of issues their products/services have. However, we cannot guarantee that issues will be resolved.
+
+This is not a place to ask for status updates on your key request. 
 
 Before creating an issue, please do the following:
 
