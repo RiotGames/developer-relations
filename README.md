@@ -1,7 +1,7 @@
 #
 # Riot Games Developer Relations Repo
 
-Welcome to the Riot Games Developer Relations repo. The purpose of this repo is exclusively bug reporting for tools in the Riot Games Developer Ecosystem.
+Welcome to the Riot Games Developer Relations repo. The purpose of this repo is exclusively bug reporting for tools in the Riot Games Developer Ecosystem. This is not a place to ask for status updates on your key request, such requests will be closed.
 
 Everything else can be found at the following links:
 
